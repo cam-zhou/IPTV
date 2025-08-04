@@ -1,0 +1,31 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN USA" group-title="News", CNN USA
+http://free.fulltvhd.com/live/cnnusa.m3u8
+
+#EXTINF:-1 tvg-id="CNNInternational" tvg-name="CNN International" group-title="News", CNN International
+http://live.cdn-cnn.com/cnnintl/cnnintl_1.m3u8
+
+#EXTINF:-1 tvg-id="FoxNews" tvg-name="Fox News" group-title="News", Fox News
+http://161.0.157.6/PLTV/88888888/224/3221226024/index.m3u8
+
+#EXTINF:-1 tvg-id="MSNBC" tvg-name="MSNBC" group-title="News", MSNBC
+http://free.fulltvhd.com/live/msnbc.m3u8
+
+#EXTINF:-1 tvg-id="CBC" tvg-name="CBC News Network" group-title="News", CBC News
+https://cbclivedai2-i.akamaihd.net/hls/live/567245/event2/CBCHD/master.m3u8
+
+#EXTINF:-1 tvg-id="CTV" tvg-name="CTV News Channel" group-title="News", CTV News
+https://smi.ott.cineverse.com/linear/cineverse-cbcnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CityNews" tvg-name="CityNews Toronto" group-title="News", CityNews Toronto
+https://dai.google.com/linear/hls/event/5aY5N5_oT9akgXy8flHf9w/master.m3u8
+
+#EXTINF:-1 tvg-id="Newsmax" tvg-name="Newsmax" group-title="News", Newsmax
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg" tvg-name="Bloomberg Global" group-title="News", Bloomberg Global
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+
+#EXTINF:-1 tvg-id="ABCNews" tvg-name="ABC News Live" group-title="News", ABC News Live
+https://abcnews-live.akamaized.net/hls/live/2024296/abcnews4/index.m3u8
